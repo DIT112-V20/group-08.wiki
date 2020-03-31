@@ -1,0 +1,12 @@
+## Functional Requirements:
+The user controlling the car should be able to turn the car to the left.
+The user controlling the car should be able to turn the car to the right.
+The user controlling the car should be able to move the car forward.
+The user controlling the car should be able to move the car backward.
+The user controlling the car should be able to adjust the acceleration.
+
+## Non-Functional Requirement
+The car should stop move when no input directions are given.
+
+## Constraints
+The remote control must be within range of the wifi/bluetooth module
