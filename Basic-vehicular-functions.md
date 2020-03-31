@@ -4,6 +4,7 @@
 * The user controlling the car should be able to move the car forward.
 * The user controlling the car should be able to move the car backward.
 * The user controlling the car should be able to adjust the acceleration.
+* The user controlling the car should be able to make the car stop all motion instantly.
 
 ## Non-Functional Requirement
 * The car should stop move when no input directions are given.
