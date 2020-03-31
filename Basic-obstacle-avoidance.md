@@ -1,5 +1,6 @@
-## Functional Requirements:
-
+## Functional Requirements
+* Obstacle identification
+* [Basic vehicle functions](https://github.com/DIT112-V20/group-08/wiki/Basic-vehicular-functions)
 ## Non-Functional Requirement
-
+* Obstacle avoidance has priority over bluetooth EEG headset
 ## Constraints
