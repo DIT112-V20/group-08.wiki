@@ -5,6 +5,7 @@
 * The user controlling the car should be able to move the car backward.
 * The user controlling the car should be able to adjust the acceleration.
 * The user controlling the car should be able to make the car stop all motion instantly.
+* If the car loses it's connection with the remote it should stop all motion instatnly.
 
 ## Non-Functional Requirement
 * The car should stop move when no input directions are given.
