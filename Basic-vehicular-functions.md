@@ -1,3 +1,5 @@
+[Milestone page](https://github.com/DIT112-V20/group-08/milestone/2)
+
 ## Functional Requirements:
 * The user controlling the car should be able to turn the car to the left.
 * The user controlling the car should be able to turn the car to the right.
