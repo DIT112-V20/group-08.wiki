@@ -4,18 +4,18 @@
      - If the car loses its connection with the remote it should stop all motion instantly.
 * The application shall allow the headset to connect via bluetooth.
 
-### App UI functions
+## App UI functions
 * The UI shall allow the end-user to engage a kill switch to turn off the car.
 * The user controlling the smart car should be able to make the car stop all motion instantly.
 
-### Smart car navigation
+## Smart car navigation
 * The UI shall allow the end-user to turn the smart car right and left.
 * The user controlling the smart car should be able to turn the car to the left.
 * The user controlling the smart car should be able to turn the car to the right.
 * The user controlling the smart car should be able to move the car forward.
 * The user controlling the smart car should be able to move the car backward.
 
-### Smart car acceleration
+## Smart car acceleration
 * The UI shall allow end-users to control the speed of the smart car.
 * The user controlling the smart car should be able to adjust the acceleration.
 
