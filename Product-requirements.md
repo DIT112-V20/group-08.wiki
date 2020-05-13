@@ -4,7 +4,7 @@
      - If the car loses its connection with the remote it should stop all motion instantly.
 * The application shall allow the headset to connect via bluetooth.
 
-## App UI functions
+### App UI functions
 * The UI shall allow the end-user to engage a kill switch to turn off the car.
 * The user controlling the smart car should be able to make the car stop all motion instantly.
 
