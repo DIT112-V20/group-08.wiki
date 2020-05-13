@@ -72,9 +72,9 @@ As someone wearing the headset, I want to see the EEG readings in the app UI, so
 **Related issues:**
 * [EEG pulse animation #33](https://github.com/DIT112-V20/group-08/issues/33)
 
-Integrate 45 degree nav angle buttons with UI #36
+As an end-user, I want access to different types of navigation buttons, so that I can have greater control of the smart car.
 **Related issues:**
-* [As an end-user, I want access to different types of navigation buttons, so that I can have greater control of the smart car.](https://github.com/DIT112-V20/group-08/issues/36)
+* [Integrate 45 degree nav angle buttons with UI #36](https://github.com/DIT112-V20/group-08/issues/36)
 
 As a user, I want to review the code via the github link so that I can read the code myself.
 **Related issues:**
