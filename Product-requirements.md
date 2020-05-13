@@ -1,47 +1,47 @@
-# Functional requirements
-## Connectivity
+## Functional requirements
+### Connectivity
 * The application shall be able to connect to the smart car via wifi.
      - If the car loses its connection with the remote it should stop all motion instantly.
 * The application shall allow the headset to connect via bluetooth.
 
-## App UI functions
+### App UI functions
 * The UI shall allow the end-user to engage a kill switch to turn off the car.
 * The user controlling the smart car should be able to make the car stop all motion instantly.
 
-## Smart car navigation
+### Smart car navigation
 * The UI shall allow the end-user to turn the smart car right and left.
 * The user controlling the smart car should be able to turn the car to the left.
 * The user controlling the smart car should be able to turn the car to the right.
 * The user controlling the smart car should be able to move the car forward.
 * The user controlling the smart car should be able to move the car backward.
 
-## Smart car acceleration
+### Smart car acceleration
 * The UI shall allow end-users to control the speed of the smart car.
 * The user controlling the smart car should be able to adjust the acceleration.
 
-## EEG data
+### EEG data
 * The app shall display changes in the EEG readings from the headset.
 * The smart car shall respond to EEG data sent from the app.
      - The smart car speed shall increase upon concentrated mind and decrease upon distracted mind.
      - The system shall be able to gather data from the EEG-chip in our headset.
      - The system shall convert the data from the EEG-chip to integers.
 
-# Non-functional requirements
+## Non-functional requirements
 
-## Connectivity
+### Connectivity
 * The application shall be able to connect to the smart car via wifi in 10 seconds.
 * The application shall allow the headset to connect via bluetooth in 10 seconds.
 
-## App UI functions
+### App UI functions
 * The end-user shall be able to fully understand the UI within 30s.
 
-## Smart car navigation
+### Smart car navigation
 * The car should stop move when no input directions are given.
 
-## EEG data
+### EEG data
 * Car should change motion upon EEG data update within 10 seconds.
 
-# Constraints
+## Constraints
 
-## Connectivity
+### Connectivity
 * The remote control must be within range of the wifi/bluetooth module.
