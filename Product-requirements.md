@@ -4,7 +4,7 @@
      - If the car loses its connection with the remote it should stop all motion instantly.
 * The application shall allow the headset to connect via bluetooth.
 
-## App UI controls
+## App UI functions
 * The UI shall allow the end-user to engage a kill switch to turn off the car.
 * The user controlling the smart car should be able to make the car stop all motion instantly.
 
@@ -28,12 +28,20 @@
 
 # Non-functional requirements
 
+## Connectivity
 * The application shall be able to connect to the smart car via wifi in 10 seconds.
 * The application shall allow the headset to connect via bluetooth in 10 seconds.
+
+## App UI functions
 * The end-user shall be able to fully understand the UI within 30s.
+
+## Smart car navigation
 * The car should stop move when no input directions are given.
+
+## EEG data
 * Car should change motion upon EEG data update within 10 seconds.
 
 # Constraints
 
+## Connectivity
 * The remote control must be within range of the wifi/bluetooth module.
