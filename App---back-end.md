@@ -1,6 +1,6 @@
 [Milestone page](https://github.com/DIT112-V20/group-08/milestone/6)
 ## Functional Requirements
-* The application shall be able to connect to the smartcar via wifi.
+* The application shall be able to connect to the smartcar via  bluetooth.
 * The application shall allow the headset to connect via bluetooth.
 * The application shall have the external link for the group github page.
 * The application shall have a joystick controlling the direction of car in manual mode.
