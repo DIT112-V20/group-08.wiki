@@ -18,3 +18,4 @@
 
 ## Constraints
 * The remote control must be within range of the wifi/bluetooth module
+* The chip has limited memory and cannot include bluetooth library
