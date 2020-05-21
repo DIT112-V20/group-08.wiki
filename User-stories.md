@@ -18,7 +18,7 @@ As a user i want to be able to control the car with devices connected to the sam
 **Related issues:**
 * [Wifiserver on esp32 #53](https://github.com/DIT112-V20/group-08/issues/53)
 
-As a user, I want to be able to connect to the smart car via wifi, so that I can drive my car with a remote control app.
+As a user, I want to be able to connect to the smart car via bluetooth, so that I can drive my car with a remote control app.
 **Related issues:** [#12](https://github.com/DIT112-V20/group-08/issues/12)
 
 ## Smart car navigation
