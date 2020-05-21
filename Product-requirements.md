@@ -1,6 +1,6 @@
 ## Functional requirements
 ### Connectivity
-* The application shall be able to connect to the smart car via wifi.
+* The application shall be able to connect to the smart car via bluetooth
      - If the car loses its connection with the remote it should stop all motion instantly.
 * The application shall allow the headset to connect via bluetooth.
 
