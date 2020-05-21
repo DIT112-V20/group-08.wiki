@@ -5,4 +5,5 @@
 ## Non-Functional Requirement
 * Obstacle avoidance has priority over bluetooth EEG headset
 ## Constraints
-* Range of sensors
+* Range of sensors. 
+* Infrared sensor does not work.
