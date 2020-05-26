@@ -18,7 +18,6 @@
 ### EEG data
 * The app shall display changes in the EEG readings from the headset.
 * The smart car shall respond to EEG data sent from the app.
-     - The smart car speed shall increase upon concentrated mind and decrease upon distracted mind.
      - The system shall be able to gather data from the EEG-chip in our headset.
      - The system shall convert the data from the EEG-chip to integers.
 
