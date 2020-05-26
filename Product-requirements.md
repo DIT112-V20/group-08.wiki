@@ -15,10 +15,6 @@
 * The user controlling the smart car should be able to move the car forward.
 * The user controlling the smart car should be able to move the car backward.
 
-### Smart car acceleration
-* The UI shall allow end-users to control the speed of the smart car.
-* The user controlling the smart car should be able to adjust the acceleration.
-
 ### EEG data
 * The app shall display changes in the EEG readings from the headset.
 * The smart car shall respond to EEG data sent from the app.
