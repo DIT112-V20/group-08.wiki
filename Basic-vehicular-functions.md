@@ -9,7 +9,6 @@
 * The user controlling the car should be able to turn the car to front right.
 * The user controlling the car should be able to move the car back left.
 * The user controlling the car should be able to move the car back right.
-* The user controlling the car should be able to adjust the acceleration.
 * The user controlling the car should be able to make the car stop all motion instantly.
 * If the car loses it's connection with the remote it should stop all motion instantly.
 
