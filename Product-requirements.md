@@ -14,6 +14,10 @@
 * The user controlling the smart car should be able to turn the car to the right.
 * The user controlling the smart car should be able to move the car forward.
 * The user controlling the smart car should be able to move the car backward.
+* The user controlling the car should be able to turn the car to front left.
+* The user controlling the car should be able to turn the car to front right.
+* The user controlling the car should be able to move the car back left.
+* The user controlling the car should be able to move the car back right.
 
 ### EEG data
 * The app shall display changes in the EEG readings from the headset.
