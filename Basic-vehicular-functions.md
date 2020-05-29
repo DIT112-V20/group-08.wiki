@@ -13,7 +13,7 @@
 * If the car loses it's connection with the remote it should stop all motion instantly.
 
 ## Non-Functional Requirement
-* The car should stop move when no input directions are given.
+* The car should stop moving when no input directions are given.
 
 ## Constraints
 * The remote control must be within range of the wifi/bluetooth module
