@@ -20,4 +20,3 @@ Goals we hoped to reach while developing our system
 4. [Car motion with EEG data](https://github.com/DIT112-V20/group-08/wiki/Car-motion-with-EEG-data)
 5. [App - back end](https://github.com/DIT112-V20/group-08/wiki/App-back-end)
 6. [App - front end](https://github.com/DIT112-V20/group-08/wiki/App-front-end)
-7. [Connection of hardwares](https://github.com/DIT112-V20/group-08/wiki/Connection-of-hardwares)
