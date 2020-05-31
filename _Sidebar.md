@@ -8,5 +8,5 @@ Welcome page and team member info
 2. [Basic obstacle avoidance](https://github.com/DIT112-V20/group-08/wiki/Basic-obstacle-avoidance)
 3. [Gather data from EEG chip](https://github.com/DIT112-V20/group-08/wiki/Gather-data-from-EEG-chip)
 4. [Car motion with EEG data](https://github.com/DIT112-V20/group-08/wiki/Car-motion-with-EEG-data)
-5. [App - back end](https://github.com/DIT112-V20/group-08/wiki/App---back-end)
+5. [App - back end](https://github.com/DIT112-V20/group-08/wiki/App-back-end)
 6. [App - front end](https://github.com/DIT112-V20/group-08/wiki/App-front-end)
