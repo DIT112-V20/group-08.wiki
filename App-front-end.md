@@ -20,3 +20,6 @@ The goal of this [milestone](https://github.com/DIT112-V20/group-08/milestone/4)
 
 ## Non-Functional Requirements
 * The end-user shall be able to understand the basic functionality available in the UI within 30s.
+
+## Constraints
+* The application can only run on Android operating systems.
