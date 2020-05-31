@@ -1,4 +1,6 @@
 [Milestone page](https://github.com/DIT112-V20/group-08/milestone/2)
+## Milestone goals
+The goal of this milestone is to provide the system with the basic foundation of movement for the smartcar.
 
 ## Functional Requirements:
 * The user controlling the car should be able to turn the car to the left.
