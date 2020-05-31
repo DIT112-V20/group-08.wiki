@@ -2,7 +2,7 @@
 ![](https://github.com/DIT112-V20/group-08/blob/documentation/readme-images/neurodrive-system.png?raw=true)
 
 ## System description
-The goal this project has been to explore alternative user-input in software development, by monitoring electrical activity in the brain - [EEG readings](https://en.wikipedia.org/wiki/Electroencephalography), and then utilising the gathered data to drive an Arduino smart car.
+The goal this project has been to explore alternative user-input in software development, by monitoring electrical activity in the brain - [EEG readings](https://en.wikipedia.org/wiki/Electroencephalography), and then utilising the gathered data to drive an Arduino smart car. In order to manage this process, we also developed an android application for visualising the EEG concentration level readings.
 
 ## Team members
 | Name | Project contribution |
