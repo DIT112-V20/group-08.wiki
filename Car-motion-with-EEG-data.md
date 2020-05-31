@@ -2,5 +2,5 @@
 ## Functional Requirements
 * Car shall respond to EEG data sent from the app.
 ## Non-Functional Requirements
-* Car should change motion upon EEG data update within 10 seconds.
+* Car should change motion upon EEG data update within 2 seconds.
 ## Constraints
