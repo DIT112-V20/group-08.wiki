@@ -10,7 +10,7 @@ How to use our system
 Things our android application and system can do
 * [EEG smart car control](https://github.com/DIT112-V20/group-08/wiki/EEG-smart-car-control)
 * [Smartphone gyroscope steering](https://github.com/DIT112-V20/group-08/wiki/Smartphone-gyroscope-steering)
-* [Joystick manual smart car control](https://github.com/DIT112-V20/group-08/wiki/Joystick-manual-smart-car-control)
+* [Joystick smart car control](https://github.com/DIT112-V20/group-08/wiki/Joystick-manual-smart-car-control)
 
 ### Milestones
 Goals we hoped to reach while developing our system
