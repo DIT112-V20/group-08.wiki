@@ -5,4 +5,3 @@ The goal of this [milestone](https://github.com/DIT112-V20/group-08/milestone/5)
 * The car shall stop and be still as long as the EEG data is equal to, or below 60.
 ## Non-Functional Requirements
 * Car should change motion upon EEG data update within 2 seconds.
-## Constraints
