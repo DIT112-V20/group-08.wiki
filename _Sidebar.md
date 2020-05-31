@@ -2,6 +2,7 @@
 Welcome page and team member info
 
 ### General system information
+How to use our system
 * [Application installation](https://github.com/DIT112-V20/group-08/wiki/Application-installation)
 * [Hardware set-up](https://github.com/DIT112-V20/group-08/wiki/Hardware-set-up)
 
@@ -12,6 +13,7 @@ Things our android application and system can do
 * [Joystick manual smart car control](https://github.com/DIT112-V20/group-08/wiki/Joystick-manual-smart-car-control)
 
 ### Milestones
+Goals we hoped to reach while developing our system
 1. [Basic vehicle functions](https://github.com/DIT112-V20/group-08/wiki/Basic-vehicular-functions)
 2. [Basic obstacle avoidance](https://github.com/DIT112-V20/group-08/wiki/Basic-obstacle-avoidance)
 3. [Gather data from EEG chip](https://github.com/DIT112-V20/group-08/wiki/Gather-data-from-EEG-chip)
