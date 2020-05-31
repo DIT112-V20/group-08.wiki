@@ -3,4 +3,4 @@ The application enables user to navigate the smart car manually through the joys
 
 
 ## Example use case
-This feature could be applied in a situation when user want to navigate the smart car manually. 
+This feature could be applied in a situation where an end-user wants to navigate the smart car manually. 
