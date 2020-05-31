@@ -7,9 +7,9 @@ Welcome page and team member info
 
 ### Application features
 Things our android application and system can do
-* EEG data for smart car control
-* Smartphone gyroscope steering
-* Joystick manual smart car control
+* [EEG smart car control](https://github.com/DIT112-V20/group-08/wiki/EEG-smart-car-control)
+* [Smartphone gyroscope steering](https://github.com/DIT112-V20/group-08/wiki/Smartphone-gyroscope-steering)
+* [Joystick manual smart car control](https://github.com/DIT112-V20/group-08/wiki/Joystick-manual-smart-car-control)
 
 ### Milestones
 1. [Basic vehicle functions](https://github.com/DIT112-V20/group-08/wiki/Basic-vehicular-functions)
