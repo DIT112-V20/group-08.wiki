@@ -2,6 +2,7 @@
 Welcome page and team member info
 ### General system information
 * [Application set-up](https://github.com/DIT112-V20/group-08/wiki/Application-set-up)
+* [Hardware set-up](https://github.com/DIT112-V20/group-08/wiki/Hardware-set-up)
 ### Milestones
 1. [Basic vehicle functions](https://github.com/DIT112-V20/group-08/wiki/Basic-vehicular-functions)
 2. [Basic obstacle avoidance](https://github.com/DIT112-V20/group-08/wiki/Basic-obstacle-avoidance)
