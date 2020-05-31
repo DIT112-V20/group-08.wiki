@@ -1,8 +1,16 @@
 ### [Home](https://github.com/DIT112-V20/group-08/wiki)
 Welcome page and team member info
+
 ### General system information
 * [Application installation](https://github.com/DIT112-V20/group-08/wiki/Application-installation)
 * [Hardware set-up](https://github.com/DIT112-V20/group-08/wiki/Hardware-set-up)
+
+### Application features
+Things our android application and system can do
+* EEG data for smart car control
+* Smartphone gyroscope steering
+* Joystick manual smart car control
+
 ### Milestones
 1. [Basic vehicle functions](https://github.com/DIT112-V20/group-08/wiki/Basic-vehicular-functions)
 2. [Basic obstacle avoidance](https://github.com/DIT112-V20/group-08/wiki/Basic-obstacle-avoidance)
